@@ -12,6 +12,7 @@ export function Contact() {
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    const formEl = e.currentTarget;
     setStatus("sending");
     const form = new FormData(e.currentTarget);
     const data = {
@@ -28,7 +29,7 @@ export function Contact() {
       });
       if (!res.ok) throw new Error("Failed");
       setStatus("sent");
-      e.currentTarget.reset();
+      formEl.reset();
     } catch {
       setStatus("error");
     }
