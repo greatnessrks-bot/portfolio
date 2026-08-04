@@ -18,6 +18,21 @@ export const metadata: Metadata = {
   title: "Greatness Ahamefule — Fullstack Developer",
   description:
     "I build fast, reliable web apps for clients who need real results.",
+  metadataBase: new URL("https://greatnessrks-portfolio.vercel.app"),
+  openGraph: {
+    title: "Greatness Ahamefule — Fullstack Developer",
+    description:
+      "I build fast, reliable web apps for clients who need real results.",
+    images: ["/og-image.jpg"],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Greatness Ahamefule — Fullstack Developer",
+    description:
+      "I build fast, reliable web apps for clients who need real results.",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({
