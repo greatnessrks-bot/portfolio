@@ -48,7 +48,7 @@ export function Hero() {
   Hire Me
 </Button>
 <Button
-  render={<Link href="#tech-stack" />}
+  render={<Link href="/portfolio" />}
   nativeButton={false}
   variant="outline"
   size="lg"
