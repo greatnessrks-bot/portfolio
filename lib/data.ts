@@ -151,9 +151,10 @@ export const tools = [
 
 export const certificates = [
   {
-    title: "Certificate Name",
-    issuer: "Issuing Platform/Org",
-    year: "2026",
-    link: "",
+    title: "Backend Development Training - Cohort II",
+    issuer: "Skillup Imo (Imo State Government)",
+    year: "2025",
+    image: "/certificates/skillup-imo-backend.jpg",
+    link: "https://www.imodigitalcity.com/skillup",
   },
 ];

@@ -15,7 +15,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Your Name — Fullstack Developer",
+  title: "Greatness Ahamefule — Fullstack Developer",
   description:
     "I build fast, reliable web apps for clients who need real results.",
 };

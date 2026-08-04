@@ -92,17 +92,30 @@ export function PortfolioTabs() {
       )}
 
       {tab === "certificates" && (
-        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+        <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {certificates.map((cert, i) => (
             <Reveal key={cert.title} delay={i * 75}>
-              <div className="rounded-2xl border border-[#2a2a2a] bg-[#111111] p-6">
-                <p className="font-display font-semibold text-[#e5e5e5]">
-                  {cert.title}
-                </p>
-                <p className="mt-1 text-sm text-[#8a8a8a]">
-                  {cert.issuer} · {cert.year}
-                </p>
-              </div>
+              <Link href={cert.link} target="_blank" rel="noopener noreferrer">
+                <div className="overflow-hidden rounded-2xl border border-[#2a2a2a] bg-[#111111] transition-colors hover:border-[#4a4a4a]">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden">
+                    <Image
+                      src={cert.image}
+                      alt={cert.title}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <p className="font-display font-semibold text-[#e5e5e5]">
+                      {cert.title}
+                    </p>
+                    <p className="mt-1 text-sm text-[#8a8a8a]">
+                      {cert.issuer} · {cert.year}
+                    </p>
+                  </div>
+                </div>
+              </Link>
             </Reveal>
           ))}
         </div>
