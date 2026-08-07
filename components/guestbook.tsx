@@ -15,6 +15,7 @@ import {
   Gamepad2,
   Keyboard,
   HardDrive,
+  Loader2,
   type LucideIcon,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -50,6 +51,7 @@ const PREVIEW_LIMIT = 5;
 
 export function Guestbook() {
   const [comments, setComments] = useState<Comment[]>([]);
+  const [loading, setLoading] = useState(true);
   const [name, setName] = useState("");
   const [comment, setComment] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
@@ -58,6 +60,7 @@ export function Guestbook() {
     const res = await fetch("/api/comments");
     const data = await res.json();
     setComments(data.comments ?? []);
+    setLoading(false);
   }
 
   useEffect(() => {
@@ -105,8 +108,11 @@ export function Guestbook() {
         <Button
           type="submit"
           disabled={status === "sending"}
-          className="btn-metallic border-0"
+          className="btn-metallic flex items-center gap-2 border-0"
         >
+          {status === "sending" && (
+            <Loader2 className="h-4 w-4 animate-spin" />
+          )}
           {status === "sending" ? "Posting..." : "Post Comment"}
         </Button>
         {status === "error" && (
@@ -118,29 +124,36 @@ export function Guestbook() {
         <p className="font-display text-sm font-semibold uppercase tracking-wide text-[#8a8a8a]">
           Posted Comments
         </p>
-        <div className="mt-4 space-y-4">
-          {visibleComments.map((c, i) => {
-            const Icon = iconMap[c.icon] ?? Cpu;
-            return (
-              <Reveal key={c.id} delay={i * 50}>
-                <div className="flex gap-4 rounded-2xl border border-[#2a2a2a] bg-[#111111] p-5">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#2a2a2a] bg-[#1a1a1a]">
-                    <Icon className="h-5 w-5 text-[#c0c0c0]" />
+
+        {loading ? (
+          <div className="mt-8 flex justify-center">
+            <Loader2 className="h-6 w-6 animate-spin text-[#8a8a8a]" />
+          </div>
+        ) : (
+          <div className="mt-4 space-y-4">
+            {visibleComments.map((c, i) => {
+              const Icon = iconMap[c.icon] ?? Cpu;
+              return (
+                <Reveal key={c.id} delay={i * 50}>
+                  <div className="flex gap-4 rounded-2xl border border-[#2a2a2a] bg-[#111111] p-5">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#2a2a2a] bg-[#1a1a1a]">
+                      <Icon className="h-5 w-5 text-[#c0c0c0]" />
+                    </div>
+                    <div>
+                      <p className="font-display font-semibold text-[#e5e5e5]">
+                        {c.name}
+                      </p>
+                      <p className="mt-1 text-sm text-[#8a8a8a]">{c.comment}</p>
+                      <p className="mt-2 text-xs text-[#5a5a5a]">
+                        {formatDateTime(c.created_at)}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="font-display font-semibold text-[#e5e5e5]">
-                      {c.name}
-                    </p>
-                    <p className="mt-1 text-sm text-[#8a8a8a]">{c.comment}</p>
-                    <p className="mt-2 text-xs text-[#5a5a5a]">
-                      {formatDateTime(c.created_at)}
-                    </p>
-                  </div>
-                </div>
-              </Reveal>
-            );
-          })}
-        </div>
+                </Reveal>
+              );
+            })}
+          </div>
+        )}
 
         {comments.length > PREVIEW_LIMIT && (
           <div className="mt-6 text-center">
