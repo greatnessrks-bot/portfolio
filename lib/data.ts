@@ -1,5 +1,21 @@
 export const projects = [
   {
+    slug: "dokks",
+    title: "Dokks",
+    description: "A simple AI document assistant. Upload a spreadsheet, CSV, Word, PowerPoint, PDF or image, then ask for a summary or find a specific point in it.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Gemini API", "Recharts"],
+    image: "/projects/dokks.png",
+    liveUrl: "https://dokks-nez.vercel.app",
+    githubUrl: "",
+    features: [
+      "Ask questions about CSV, Excel, Word, PowerPoint and PDF files",
+      "Read text from photos and images",
+      "Charts when they help explain an answer",
+      "Answers in English, French or Spanish",
+      "Separate saved chat for each document",
+    ],
+  },
+  {
     slug: "absu-csc-portal",
     title: "ABSU Computer Science Department",
     description: "A simple website showcasing information about ABSU's Computer Science department - courses, lecturers, etc.",
