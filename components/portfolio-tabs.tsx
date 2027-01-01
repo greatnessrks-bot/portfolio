@@ -66,7 +66,16 @@ export function PortfolioTabs() {
                     />
                   </div>
                   <div className="p-6">
-                    <p className="font-display text-lg font-bold text-[#e5e5e5]">
+                    <p className="flex items-center gap-2 font-display text-lg font-bold text-[#e5e5e5]">
+                      {"logo" in project && project.logo && (
+                        <Image
+                          src={project.logo}
+                          alt=""
+                          width={28}
+                          height={28}
+                          className="rounded-md"
+                        />
+                      )}
                       {project.title}
                     </p>
                     <p className="mt-2 text-sm text-[#8a8a8a]">

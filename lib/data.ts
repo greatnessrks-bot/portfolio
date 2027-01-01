@@ -17,6 +17,7 @@ export const projects = [
   },
   {
     slug: "pixx",
+    logo: "/logos/pixx.png",
     title: "Pixx",
     description: "An Android app for sharing files phone to phone. Connect two phones by hotspot, shake, and send photos, videos and audio without WhatsApp's loss of quality.",
     tags: ["Flutter", "Dart", "Kotlin", "Android"],
@@ -33,6 +34,7 @@ export const projects = [
   },
   {
     slug: "dokks",
+    logo: "/logos/dokks.png",
     title: "Dokks",
     description: "A simple AI document assistant. Upload a spreadsheet, CSV, Word, PowerPoint, PDF or image, then ask for a summary or find a specific point in it.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Gemini API", "Recharts"],

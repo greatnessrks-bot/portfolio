@@ -18,13 +18,14 @@ export const experience = [
   },
   {
     year: 2026,
-    title: "Shipped: Pixx, my own OAuth and a conference site",
+    title: "Shipped: Dokks, Pixx, my own OAuth and a conference site",
     stats: [
-      { label: "Built", value: "Pixx, OAuth, a conference site" },
+      { label: "Built", value: "Dokks, Pixx, OAuth, a conference site" },
       { label: "Team projects", value: "In progress" },
     ],
     milestones: [
       "Built my own OAuth",
+      "Built Dokks, an AI assistant that summarises documents and finds points in them",
       "Built Pixx, an Android app that sends files from phone to phone with a shake",
       "Built a website for an upcoming conference",
       "Started a few big team projects, still in development (details after launch)",
