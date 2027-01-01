@@ -18,16 +18,16 @@ export const experience = [
   },
   {
     year: 2026,
-    title: "Building my own: Pixx, OAuth and team projects",
+    title: "Shipped: Pixx, my own OAuth and a conference site",
     stats: [
       { label: "Built", value: "Pixx, OAuth, a conference site" },
-      { label: "Team projects", value: "Started" },
+      { label: "Team projects", value: "In progress" },
     ],
     milestones: [
       "Built my own OAuth",
       "Built Pixx, an Android app that sends files from phone to phone with a shake",
       "Built a website for an upcoming conference",
-      "Started a few big projects with teams, which we plan to complete in 2027",
+      "Started a few big team projects, still in development (details after launch)",
     ],
     skills: ["Kotlin", "Flutter", "Dart", "OAuth"],
   },
