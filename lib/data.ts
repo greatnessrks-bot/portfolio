@@ -1,5 +1,21 @@
 export const projects = [
   {
+    slug: "pixx",
+    title: "Pixx",
+    description: "An Android app for sharing files phone to phone. Connect two phones by hotspot, shake, and send photos, videos and audio without WhatsApp's loss of quality.",
+    tags: ["Flutter", "Dart", "Kotlin", "Android"],
+    image: "/projects/pixx.png",
+    liveUrl: "https://drive.google.com/file/d/1SbasdZBqIrNOWFzT3Kk91ijwoOSNbJZz/view?usp=drive_link",
+    liveLabel: "Download APK",
+    githubUrl: "",
+    features: [
+      "Shake the phone to send",
+      "Choose up to 5 photos or videos at a time, or add audio",
+      "Finds nearby devices automatically using UDP broadcast",
+      "Direct transfer over HTTP between the two phones",
+    ],
+  },
+  {
     slug: "dokks",
     title: "Dokks",
     description: "A simple AI document assistant. Upload a spreadsheet, CSV, Word, PowerPoint, PDF or image, then ask for a summary or find a specific point in it.",
