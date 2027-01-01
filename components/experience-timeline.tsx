@@ -17,7 +17,7 @@ export function ExperienceTimeline() {
           </h2>
           <div className="mt-3 h-1 w-16 rounded-full bg-[linear-gradient(90deg,_#ffffff,_#8a8a8a)]" />
           <p className="mt-4 text-[#8a8a8a]">
-            I&apos;ve spent the last {years.length}+ years turning ideas into
+            I&apos;ve spent the last {years[0].year - years[years.length - 1].year}+ years turning ideas into
             working, shipped products — from my first lines of code to full
             production apps today. Click a year to see what I built and
             learned along the way.

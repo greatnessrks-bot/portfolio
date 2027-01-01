@@ -1,18 +1,35 @@
 export const experience = [
   {
-    year: 2026,
-    title: "Scaling up: a second client, two projects, and my first game",
+    year: 2027,
+    title: "Building, competing and growing",
     stats: [
-      { label: "Clients", value: "2 total" },
-      { label: "Projects", value: "1 live, 2 in progress" },
+      { label: "Focus", value: "Conferences & hackathons" },
+      { label: "Team projects", value: "In progress" },
     ],
     milestones: [
-      "Landed a second client, taking on two projects at once — a website and a mobile app",
-      "Completed and launched the client's website",
-      "Currently developing the accompanying mobile app",
-      "Started building my first indie game — still a work in progress, but making steady progress",
+      "Preparing for tech conferences and hackathons, in Port Harcourt and across Nigeria",
+      "Working to complete the big team projects started in 2026",
+      "Taking on more client work",
+      "Building new personal projects, including my first cybersecurity tool",
+      "Sharing what I build through motion graphics and content",
     ],
-    skills: ["Kotlin"],
+    skillsHeading: "Skills I'm Building",
+    skills: ["Cybersecurity"],
+  },
+  {
+    year: 2026,
+    title: "Shipped: Pixx, my own OAuth and a conference site",
+    stats: [
+      { label: "Built", value: "Pixx, OAuth, a conference site" },
+      { label: "Team projects", value: "In progress" },
+    ],
+    milestones: [
+      "Built my own OAuth",
+      "Built Pixx, an Android app that sends files from phone to phone with a shake",
+      "Built a website for an upcoming conference",
+      "Started a few big team projects, still in development (details after launch)",
+    ],
+    skills: ["Kotlin", "Flutter", "Dart", "OAuth"],
   },
   {
     year: 2025,

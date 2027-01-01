@@ -1,5 +1,21 @@
 export const projects = [
   {
+    slug: "grace4grades",
+    title: "Grace4Grades Conference",
+    description: "A website for a student prayer conference hosted by Believers' Loveworld RSU Chapter, with online registration, invites and a countdown to the event.",
+    tags: ["Next.js", "React", "JavaScript", "Neon", "PostgreSQL", "Motion", "CSS"],
+    image: "/projects/grace4grades.png",
+    liveUrl: "https://grace-4-grades.vercel.app",
+    githubUrl: "",
+    features: [
+      "Online registration with invite codes",
+      "Easy sharing of invites, including WhatsApp links",
+      "Volunteer and partnership pages",
+      "Password-protected organiser view with CSV downloads and printing",
+      "Custom styling and animations, without a CSS framework",
+    ],
+  },
+  {
     slug: "pixx",
     title: "Pixx",
     description: "An Android app for sharing files phone to phone. Connect two phones by hotspot, shake, and send photos, videos and audio without WhatsApp's loss of quality.",
@@ -59,33 +75,6 @@ export const projects = [
       "School information pages",
     ],
   },
-  {
-    slug: "alien-sprint",
-    title: "Alien Killer",
-    description: "A simple sci-fi game with aliens and an astronaut.",
-    tags: ["React", "Next.js", "Javascript"],
-    image: "/projects/alien-sprint.png",
-    liveUrl: "https://alien-sprint.vercel.app",
-    githubUrl: "",
-    features: [
-      "Playable browser-based game",
-      "Sci-fi themed characters and levels",
-    ],
-  },
-  {
-  slug: "greatness-learning-app",
-  title: "Greatness Learning App",
-  description: "A fully functional web app where pupils and students of various ages and classes can learn and study with diverse learning materials and tests to keep them ahead in their classes or exams.",
-  tags: ["Next.js", "TypeScript", "Tailwind CSS", "ShadCN UI", "Resend", "Supabase"],
-  image: "/projects/greatness-learning-app.png",
-  liveUrl: "https://greatness-learning-app.vercel.app",
-  githubUrl: "",
-  features: [
-    "Learning materials organized by age group and class level",
-    "Tests to help students track progress and stay exam-ready",
-    "Built with a fullstack Next.js and Supabase backend",
-  ],
-},
 ];
 
 export const services = [

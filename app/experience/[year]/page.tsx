@@ -70,7 +70,7 @@ export default async function ExperienceYearPage({
       <Reveal delay={300}>
         <div className="mt-12">
           <p className="font-display text-lg font-semibold text-[#e5e5e5]">
-            Skills Gained
+            {"skillsHeading" in data ? data.skillsHeading : "Skills Gained"}
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
             {data.skills.map((skill) => (
