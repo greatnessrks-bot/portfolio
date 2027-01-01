@@ -50,7 +50,7 @@ export default async function ProjectDetailPage({
               rel="noopener noreferrer"
               className="btn-metallic rounded-md px-6 py-2 text-sm font-medium"
             >
-              Live Site
+              {"liveLabel" in project ? project.liveLabel : "Live Site"}
             </a>
           )}
           {project.githubUrl && (
